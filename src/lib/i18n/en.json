@@ -1,0 +1,169 @@
+{
+  "app": {
+    "name": "Good Groups",
+    "tagline": "Your people. Your events. Together."
+  },
+  "nav": {
+    "discover": "Discover",
+    "groups": "Groups",
+    "myEvents": "My Events",
+    "login": "Log in",
+    "startGroup": "Start a Group",
+    "profile": "My Profile",
+    "logout": "Log out"
+  },
+  "landing": {
+    "hero": {
+      "title": "Your people.",
+      "titleAccent": "Your events.",
+      "titleEnd": "Together.",
+      "description": "Good Groups is the simple, warm community and events platform for real-life groups. Whether you run a book club, parent network, or neighbourhood association — Good Groups gives your group a beautiful home without the noise of social media.",
+      "cta": "Start your Good Group",
+      "explore": "Explore groups"
+    },
+    "features": {
+      "title": "Everything you need to gather",
+      "subtitle": "We've stripped away the noise so you can focus on what matters: spending time together.",
+      "home": {
+        "title": "A home for your group",
+        "description": "Every Good Groups community gets its own page — members, upcoming events, and announcements in one place. No algorithm deciding who sees what."
+      },
+      "events": {
+        "title": "Events made simple",
+        "description": "Create a beautiful event page in two minutes. Members get reminders, you get RSVPs without the headache."
+      },
+      "discover": {
+        "title": "Find your people",
+        "description": "Browse local and interest-based communities in your area. Join the ones that feel right and start connecting."
+      }
+    },
+    "howItWorks": {
+      "title": "Gathering shouldn't be complicated",
+      "subtitle": "Get your group set up in minutes, not hours.",
+      "steps": [
+        {
+          "title": "Create your Good Group",
+          "description": "Takes just two minutes. Add a name, a photo, and a quick description."
+        },
+        {
+          "title": "Host your first event",
+          "description": "Set a time and place. Share the link anywhere — email, text, or WhatsApp."
+        },
+        {
+          "title": "Keep it going",
+          "description": "Use your Good Groups home to share updates, welcome new members, and build real community."
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "Loved by local organizers",
+      "items": [
+        {
+          "quote": "Finally, a place to organize our neighborhood watch that doesn't rely on massive group chats or intrusive social networks. It's clean, simple, and respectful of our time.",
+          "name": "Anna K.",
+          "location": "Göteborg"
+        },
+        {
+          "quote": "I run a small cycling club. Before Good Groups, managing RSVPs was a nightmare. Now, I create an event, send the link, and people just show up. It just works.",
+          "name": "Marcus T.",
+          "location": "Copenhagen"
+        },
+        {
+          "quote": "The interface feels so calm. It doesn't scream at me with notifications. It's like a quiet, comfortable room where my book club members can connect between our monthly meetups.",
+          "name": "Sofia R.",
+          "location": "Amsterdam"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to gather your group?",
+      "subtitle": "Join thousands of local organizers building real communities, together.",
+      "button": "Start your Good Group for free"
+    }
+  },
+  "discover": {
+    "title": "Welcome back, {name}",
+    "subtitle": "Here's what's happening in your neighborhood.",
+    "upcomingEvents": "Upcoming Events for You",
+    "announcements": "Recent Announcements",
+    "suggestedGroups": "Groups you might like",
+    "exploreMore": "Explore more groups",
+    "quickAction": "Quick Action",
+    "spotsLeft": "{count} spots left!",
+    "rsvpNow": "RSVP Now",
+    "viewAll": "View all",
+    "milesAway": "{count} miles away"
+  },
+  "groups": {
+    "members": "{count} Members",
+    "joined": "Joined",
+    "join": "Join Group",
+    "leave": "Leave Group",
+    "createGroup": "Create a Group",
+    "discussions": "Discussions",
+    "events": "Events",
+    "membersTab": "Members",
+    "about": "About",
+    "shareUpdate": "Share an update, ask a question, or post a photo...",
+    "post": "Post",
+    "pinned": "Pinned",
+    "reply": "Reply",
+    "viewAll": "View all events",
+    "aboutGroup": "About this group"
+  },
+  "events": {
+    "rsvpGoing": "RSVP Going",
+    "rsvpMaybe": "Maybe",
+    "rsvpNotGoing": "Can't make it",
+    "going": "Going",
+    "maybe": "Maybe",
+    "notGoing": "Not going",
+    "save": "Save event",
+    "saved": "Saved",
+    "createEvent": "Create Event",
+    "date": "Date",
+    "time": "Time",
+    "location": "Location",
+    "attendees": "{count} going"
+  },
+  "auth": {
+    "login": "Log in",
+    "signup": "Sign up",
+    "logout": "Log out",
+    "email": "Email address",
+    "password": "Password",
+    "displayName": "Display name",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "or": "or",
+    "continueWithGoogle": "Continue with Google",
+    "loginSuccess": "Welcome back!",
+    "signupSuccess": "Account created!",
+    "loginError": "Invalid email or password.",
+    "signupError": "Could not create account."
+  },
+  "footer": {
+    "tagline": "Built for neighbors.",
+    "copyright": "© 2024 Good Groups Community.",
+    "about": "About Us",
+    "safety": "Safety Guidelines",
+    "support": "Support",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong.",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "search": "Search groups or events...",
+    "noResults": "No results found.",
+    "viewDetails": "View Details"
+  }
+}

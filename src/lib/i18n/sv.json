@@ -1,0 +1,169 @@
+{
+  "app": {
+    "name": "Good Groups",
+    "tagline": "Ditt folk. Dina events. Tillsammans."
+  },
+  "nav": {
+    "discover": "Utforska",
+    "groups": "Grupper",
+    "myEvents": "Mina events",
+    "login": "Logga in",
+    "startGroup": "Starta en grupp",
+    "profile": "Min profil",
+    "logout": "Logga ut"
+  },
+  "landing": {
+    "hero": {
+      "title": "Ditt folk.",
+      "titleAccent": "Dina events.",
+      "titleEnd": "Tillsammans.",
+      "description": "Good Groups är den enkla, varma community- och eventsplattformen för verkliga grupper. Oavsett om du driver en bokklubb, ett föräldranätverk eller en grannförening — Good Groups ger din grupp ett vackert hem utan sociala mediers brus.",
+      "cta": "Starta din Good Group",
+      "explore": "Utforska grupper"
+    },
+    "features": {
+      "title": "Allt du behöver för att samlas",
+      "subtitle": "Vi har tagit bort bruset så du kan fokusera på det som spelar roll: att tillbringa tid tillsammans.",
+      "home": {
+        "title": "Ett hem för din grupp",
+        "description": "Varje Good Groups-community får sin egen sida — medlemmar, kommande events och meddelanden på ett ställe. Ingen algoritm som bestämmer vem som ser vad."
+      },
+      "events": {
+        "title": "Events gjort enkelt",
+        "description": "Skapa en vacker eventsida på två minuter. Medlemmar får påminnelser, du får OSA utan huvudvärk."
+      },
+      "discover": {
+        "title": "Hitta ditt folk",
+        "description": "Bläddra bland lokala och intressebaserade communities i ditt område. Gå med i de som känns rätt och börja knyta kontakter."
+      }
+    },
+    "howItWorks": {
+      "title": "Att samlas ska inte vara komplicerat",
+      "subtitle": "Kom igång med din grupp på minuter, inte timmar.",
+      "steps": [
+        {
+          "title": "Skapa din Good Group",
+          "description": "Tar bara två minuter. Lägg till ett namn, ett foto och en kort beskrivning."
+        },
+        {
+          "title": "Arrangera ditt första event",
+          "description": "Sätt en tid och plats. Dela länken var som helst — mejl, sms eller WhatsApp."
+        },
+        {
+          "title": "Håll det igång",
+          "description": "Använd din Good Groups-sida för att dela uppdateringar, välkomna nya medlemmar och bygga riktig gemenskap."
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "Älskad av lokala arrangörer",
+      "items": [
+        {
+          "quote": "Äntligen ett ställe för vår grannbevakning som inte kräver stora gruppchatter eller påträngande sociala nätverk. Det är rent, enkelt och respekterar vår tid.",
+          "name": "Anna K.",
+          "location": "Göteborg"
+        },
+        {
+          "quote": "Jag driver en liten cykelklubb. Innan Good Groups var hanteringen av OSA en mardröm. Nu skapar jag ett event, skickar länken och folk dyker bara upp. Det fungerar.",
+          "name": "Marcus T.",
+          "location": "Köpenhamn"
+        },
+        {
+          "quote": "Gränssnittet känns så lugnt. Det skriker inte notifikationer åt mig. Det är som ett tyst, bekvämt rum där mina bokklubbs-medlemmar kan hålla kontakten mellan våra månatliga träffar.",
+          "name": "Sofia R.",
+          "location": "Amsterdam"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Redo att samla din grupp?",
+      "subtitle": "Gå med tusentals lokala arrangörer som bygger riktiga gemenskaper, tillsammans.",
+      "button": "Starta din Good Group gratis"
+    }
+  },
+  "discover": {
+    "title": "Välkommen tillbaka, {name}",
+    "subtitle": "Här är vad som händer i ditt grannskap.",
+    "upcomingEvents": "Kommande events för dig",
+    "announcements": "Senaste meddelanden",
+    "suggestedGroups": "Grupper du kanske gillar",
+    "exploreMore": "Utforska fler grupper",
+    "quickAction": "Snabbåtgärd",
+    "spotsLeft": "{count} platser kvar!",
+    "rsvpNow": "OSA Nu",
+    "viewAll": "Visa alla",
+    "milesAway": "{count} km bort"
+  },
+  "groups": {
+    "members": "{count} Medlemmar",
+    "joined": "Gick med",
+    "join": "Gå med i gruppen",
+    "leave": "Lämna gruppen",
+    "createGroup": "Skapa en grupp",
+    "discussions": "Diskussioner",
+    "events": "Events",
+    "membersTab": "Medlemmar",
+    "about": "Om",
+    "shareUpdate": "Dela en uppdatering, ställ en fråga eller posta ett foto...",
+    "post": "Publicera",
+    "pinned": "Fäst",
+    "reply": "Svara",
+    "viewAll": "Visa alla events",
+    "aboutGroup": "Om den här gruppen"
+  },
+  "events": {
+    "rsvpGoing": "OSA: Jag kommer",
+    "rsvpMaybe": "Kanske",
+    "rsvpNotGoing": "Kan inte komma",
+    "going": "Kommer",
+    "maybe": "Kanske",
+    "notGoing": "Kommer inte",
+    "save": "Spara event",
+    "saved": "Sparad",
+    "createEvent": "Skapa event",
+    "date": "Datum",
+    "time": "Tid",
+    "location": "Plats",
+    "attendees": "{count} kommer"
+  },
+  "auth": {
+    "login": "Logga in",
+    "signup": "Registrera dig",
+    "logout": "Logga ut",
+    "email": "E-postadress",
+    "password": "Lösenord",
+    "displayName": "Visningsnamn",
+    "forgotPassword": "Glömt lösenordet?",
+    "noAccount": "Har du inget konto?",
+    "haveAccount": "Har du redan ett konto?",
+    "or": "eller",
+    "continueWithGoogle": "Fortsätt med Google",
+    "loginSuccess": "Välkommen tillbaka!",
+    "signupSuccess": "Konto skapat!",
+    "loginError": "Ogiltig e-post eller lösenord.",
+    "signupError": "Kunde inte skapa konto."
+  },
+  "footer": {
+    "tagline": "Byggt för grannar.",
+    "copyright": "© 2024 Good Groups Community.",
+    "about": "Om oss",
+    "safety": "Säkerhetsriktlinjer",
+    "support": "Support",
+    "privacy": "Integritetspolicy",
+    "terms": "Användarvillkor"
+  },
+  "common": {
+    "loading": "Laddar...",
+    "error": "Något gick fel.",
+    "save": "Spara",
+    "cancel": "Avbryt",
+    "delete": "Ta bort",
+    "edit": "Redigera",
+    "back": "Tillbaka",
+    "next": "Nästa",
+    "submit": "Skicka",
+    "search": "Sök grupper eller events...",
+    "noResults": "Inga resultat hittades.",
+    "viewDetails": "Visa detaljer"
+  }
+}
