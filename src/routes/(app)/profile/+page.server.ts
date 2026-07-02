@@ -1,24 +1,9 @@
-import { redirect, error, fail } from '@sveltejs/kit';
-import { createServerClient } from '@supabase/ssr';
-import { PUBLIC_SUPABASE_URL, PUBLIC_SUPABASE_ANON_KEY } from '$env/static/public';
+import { redirect, fail } from '@sveltejs/kit';
+import { serverSupabase } from '$lib/server/supabase';
 import type { PageServerLoad, Actions } from './$types';
-import type { Database } from '$lib/types/database';
-
-function makeClient(cookies: Parameters<PageServerLoad>[0]['cookies']) {
-	return createServerClient<Database>(PUBLIC_SUPABASE_URL, PUBLIC_SUPABASE_ANON_KEY, {
-		cookies: {
-			getAll: () => cookies.getAll(),
-			setAll: (cookiesToSet) => {
-				cookiesToSet.forEach(({ name, value, options }) =>
-					cookies.set(name, value, { ...options, path: '/', httpOnly: false })
-				);
-			}
-		}
-	});
-}
 
 export const load: PageServerLoad = async ({ cookies }) => {
-	const supabase = makeClient(cookies);
+	const supabase = serverSupabase(cookies);
 	const { data: { user } } = await supabase.auth.getUser();
 	if (!user) throw redirect(303, '/auth/login');
 
@@ -63,7 +48,7 @@ export const load: PageServerLoad = async ({ cookies }) => {
 
 export const actions: Actions = {
 	update: async ({ cookies, request }) => {
-		const supabase = makeClient(cookies);
+		const supabase = serverSupabase(cookies);
 		const { data: { user } } = await supabase.auth.getUser();
 		if (!user) return fail(401, { error: 'Not authenticated' });
 
