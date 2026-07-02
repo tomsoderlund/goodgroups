@@ -10,12 +10,12 @@
 	$: upcoming = data.events.filter(e => new Date(e.starts_at) >= new Date());
 	$: past = data.events.filter(e => new Date(e.starts_at) < new Date());
 
-	const navItems = [
-		{ href: `/groups/${data.group.slug}`, label: 'Discussions', icon: 'forum' },
-		{ href: `/groups/${data.group.slug}/events`, label: 'Events', icon: 'event' },
-		{ href: `/groups/${data.group.slug}/members`, label: 'Members', icon: 'groups' },
-		{ href: `/groups/${data.group.slug}/about`, label: 'About', icon: 'info' }
-	];
+	$: navItems = group ? [
+		{ href: `/groups/${group.slug}`, label: 'Discussions', icon: 'forum' },
+		{ href: `/groups/${group.slug}/events`, label: 'Events', icon: 'event' },
+		{ href: `/groups/${group.slug}/members`, label: 'Members', icon: 'groups' },
+		{ href: `/groups/${group.slug}/about`, label: 'About', icon: 'info' }
+	] : [];
 </script>
 
 <svelte:head>

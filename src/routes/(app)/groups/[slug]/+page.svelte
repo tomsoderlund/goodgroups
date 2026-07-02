@@ -80,12 +80,12 @@
 		window.location.reload();
 	}
 
-	const navItems = [
+	$: navItems = group ? [
 		{ href: `/groups/${group.slug}`, label: $t('groups.discussions'), icon: 'forum' },
 		{ href: `/groups/${group.slug}/events`, label: $t('groups.events'), icon: 'event' },
 		{ href: `/groups/${group.slug}/members`, label: $t('groups.membersTab'), icon: 'groups' },
 		{ href: `/groups/${group.slug}/about`, label: $t('groups.about'), icon: 'info' }
-	];
+	] : [];
 </script>
 
 <svelte:head>

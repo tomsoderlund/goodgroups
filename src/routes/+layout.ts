@@ -12,7 +12,9 @@ export const load: LayoutLoad = async ({ fetch, data, depends }) => {
 				global: { fetch },
 				cookies: {
 					getAll() { return data?.cookies ?? []; },
-					setAll() {}
+					setAll(cookiesToSet) {
+					// not called server-side in the layout, but satisfy the interface
+				}
 				}
 			});
 

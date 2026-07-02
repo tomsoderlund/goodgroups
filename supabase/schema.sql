@@ -4,6 +4,20 @@
 
 create schema if not exists goodgroups;
 
+-- Grant schema access to Supabase roles
+grant usage on schema goodgroups to anon, authenticated, service_role;
+grant all on all tables in schema goodgroups to anon, authenticated, service_role;
+grant all on all routines in schema goodgroups to anon, authenticated, service_role;
+grant all on all sequences in schema goodgroups to anon, authenticated, service_role;
+
+-- Ensure future tables/functions are also accessible
+alter default privileges for role postgres in schema goodgroups
+  grant all on tables to anon, authenticated, service_role;
+alter default privileges for role postgres in schema goodgroups
+  grant all on routines to anon, authenticated, service_role;
+alter default privileges for role postgres in schema goodgroups
+  grant all on sequences to anon, authenticated, service_role;
+
 -- ============================================================
 -- PROFILES (extends auth.users)
 -- ============================================================
